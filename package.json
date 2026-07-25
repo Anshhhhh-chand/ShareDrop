@@ -1,0 +1,12 @@
+{
+  "name": "p2p-file-share",
+  "version": "1.0.0",
+  "description": "P2P file sharing app — WebRTC + React + Express",
+  "private": true,
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  }
+}
